@@ -1,0 +1,41 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="modal.css" />
+  <title>AI Email Assistant</title>
+</head>
+<body>
+  <div class="generate-email-box" id="generate-email-box" role="dialog" aria-label="AI Email Assistant">
+    <div class="header">
+      <h2 class="title">Generate Email</h2>
+      <button id="close-btn" aria-label="Close">✕</button>
+    </div>
+
+    <div class="email-preview" aria-live="polite">
+      <p class="email-subject">Subject: <span id="subject">Welcome</span></p>
+      <div class="email-body" id="emailBody" contenteditable="true" role="textbox" aria-label="Email body">
+        Hello — edit this email...
+      </div>
+    </div>
+
+    <div class="actions" role="group" aria-label="Email actions">
+      <div class="left-actions">
+        <button class="btn" id="undoBtn" aria-label="Undo">Undo</button>
+        <button class="btn" id="redoBtn" aria-label="Redo">Redo</button>
+      </div>
+
+      <div class="right-actions">
+        <button class="btn proofread" data-proofread="en" aria-label="Proofread English">Proofread (EN)</button>
+        <button class="btn proofread" data-proofread="hi" aria-label="Proofread Hindi">Proofread (HI)</button>
+        <button class="btn primary" id="generateBtn" aria-label="Generate email">Generate</button>
+      </div>
+    </div>
+
+    <div id="statusMsg" class="status-msg" aria-live="assertive"></div>
+  </div>
+
+  <script src="modal.js"></script>
+</body>
+</html>

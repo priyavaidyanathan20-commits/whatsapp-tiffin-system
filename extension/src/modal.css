@@ -1,0 +1,51 @@
+:root {
+  --bg: #ffffff;
+  --muted: #6b7280;
+  --primary: #1f6feb;
+  --radius: 12px;
+}
+
+/* Modal container */
+.generate-email-box {
+  width: 100%;
+  max-width: 560px;
+  box-sizing: border-box;
+  padding: 14px;
+  background: linear-gradient(180deg, #ffffff, #fbfdff);
+  border-radius: var(--radius);
+  box-shadow: 0 10px 30px rgba(15,23,42,0.08);
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  color: #0f172a;
+}
+
+/* header */
+.header { display:flex; justify-content:space-between; align-items:center; gap:8px; margin-bottom:8px; }
+.title { margin:0; font-size:16px; }
+
+/* preview */
+.email-preview { border: 1px solid #eef2f7; border-radius:8px; padding:10px; min-height:120px; overflow-wrap:anywhere; background:#fff; }
+.email-subject { margin:0 0 8px 0; font-weight:600; color:var(--muted); }
+.email-body { min-height:80px; outline:none; white-space:pre-wrap; }
+
+/* actions: key area */
+.actions { display:flex; align-items:center; justify-content:space-between; gap:12px; margin-top:12px; flex-wrap:wrap; }
+.left-actions, .right-actions { display:flex; gap:8px; align-items:center; flex-wrap:wrap; }
+
+/* buttons */
+.btn { padding:8px 12px; border-radius:8px; border:1px solid #e6e8f0; background:#fff; font-weight:600; font-size:14px; cursor:pointer; min-width:0; white-space:nowrap; }
+.btn:focus { outline:3px solid rgba(31,110,235,0.12); outline-offset:2px; }
+.btn.primary { background:var(--primary); color:#fff; border-color:rgba(31,110,235,0.9); }
+
+/* proofread button tweak (prevent grow) */
+.btn.proofread { padding:8px 10px; }
+
+/* status */
+.status-msg { margin-top:8px; font-size:13px; color:var(--muted); }
+
+/* responsive */
+@media (max-width:520px) {
+  .actions { flex-direction:column; align-items:stretch; }
+  .left-actions, .right-actions { width:100%; justify-content:space-between; }
+  .btn { width:100%; text-align:center; }
+  .right-actions .btn { margin-top:6px; }
+}
